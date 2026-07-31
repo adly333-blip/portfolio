@@ -13,24 +13,33 @@ export type IANATimeZone = Extract<keyof typeof zones, string>; // Narrow to str
 export type Person = {
   /** First name of the person */
   firstName: string;
+
   /** Last name of the person */
   lastName: string;
-  /** The name you want to display, allows variations like nicknames */
+
+  /** The name you want to display */
   name: string;
+
   /** Role or job title */
   role: string;
+
   /** Path to avatar image */
   avatar: string;
+
   /** Email address */
   email: string;
+
   /** IANA time zone location */
   location: IANATimeZone;
+
+  /** Kota yang ditampilkan di website */
+  city?: string;
+
   /** Languages spoken */
   languages?: string[];
+
   /**
-   * BCP 47 language tag for the HTML lang attribute (e.g., 'en', 'ja', 'zh-TW').
-   * Defaults to 'en' if not set.
-   * See: https://www.iana.org/assignments/language-subtag-registry
+   * BCP 47 language tag
    */
   locale?: string;
 };
