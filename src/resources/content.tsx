@@ -9,6 +9,9 @@ const person: Person = {
   avatar: "/images/avatar.jpeg",
   email: "adlychek1503@gmail.com",
 
+  // Timezone (harus menggunakan format IANA)
+  location: "Asia/Jakarta",
+
   // Lokasi yang ditampilkan di website
   city: "Banda Aceh, Indonesia",
 
@@ -59,7 +62,7 @@ const social: Social = [
 
 const home: Home = {
   path: "/",
-  image: "/images/avatar.jpeg",
+  image: "/images/og/home.jpg",
   label: "Beranda",
   title: `Portfolio ${person.name}`,
   description: `Website portfolio ${person.name}`,
